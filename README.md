@@ -4,15 +4,20 @@ A Claude Code plugin that automatically saves and surfaces reminders. When Claud
 
 ## Installation
 
+In Claude Code, run:
+
 ```bash
-git clone https://github.com/clayton/claude-code-reminders.git
-claude plugins add ./claude-code-reminders
+/plugin marketplace add clayton/claude-code-reminders
+/plugin install claude-code-reminders@claude-code-reminders
 ```
 
-Or install directly from GitHub:
+Restart Claude Code after installing.
+
+## Uninstall
 
 ```bash
-claude plugins add github:clayton/claude-code-reminders
+/plugin uninstall claude-code-reminders@claude-code-reminders
+/plugin marketplace remove claude-code-reminders
 ```
 
 ## How It Works
