@@ -5,14 +5,14 @@ A Claude Code plugin that automatically saves and surfaces reminders. When Claud
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/claude-code-reminders.git
+git clone https://github.com/clayton/claude-code-reminders.git
 claude plugins add ./claude-code-reminders
 ```
 
 Or install directly from GitHub:
 
 ```bash
-claude plugins add github:your-username/claude-code-reminders
+claude plugins add github:clayton/claude-code-reminders
 ```
 
 ## How It Works
