@@ -1,0 +1,6 @@
+{
+  "name": "claude-code-reminders",
+  "description": "Automatic reminder system for Claude Code. Saves reminders when Claude identifies 'do this later' moments, and surfaces due reminders at session start.",
+  "version": "1.0.0",
+  "author": "Clayton"
+}

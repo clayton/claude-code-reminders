@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "command": "${CLAUDE_PLUGIN_ROOT}/hooks/check-reminders.sh",
+        "timeout": 5000
+      }
+    ]
+  }
+}
