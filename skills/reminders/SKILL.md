@@ -1,5 +1,7 @@
 ---
-autoTrigger: true
+name: reminders
+description: This skill should be used when the user or Claude mentions "revisit", "check back", "follow up", "monitor", "come back to this", "in a week", "in a few days", "remind me", "circle back", "worth checking", or any other phrase suggesting a deferred action that should be revisited later. Automatically saves reminders so they surface in future sessions.
+tools: Bash
 ---
 
 # Auto-Save Reminders

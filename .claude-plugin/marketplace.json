@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/marketplace/marketplace.schema.json",
+  "name": "claude-code-reminders",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Clayton"
+  },
+  "metadata": {
+    "description": "Automatic reminder system for Claude Code. Saves reminders when Claude identifies 'do this later' moments, and surfaces due reminders at session start."
+  },
+  "plugins": [
+    {
+      "name": "claude-code-reminders",
+      "description": "Saves reminders when Claude identifies deferred actions and surfaces due reminders at session start.",
+      "repository": "https://github.com/clayton/claude-code-reminders",
+      "version": "1.0.0",
+      "author": {
+        "name": "Clayton"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["reminders", "productivity", "follow-up", "session"],
+      "tags": ["reminders", "productivity", "follow-up"],
+      "source": "./",
+      "skills": ["./skills/reminders"],
+      "strict": false
+    }
+  ]
+}

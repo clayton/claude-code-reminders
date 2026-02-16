@@ -1,9 +1,15 @@
 {
+  "description": "Check for due reminders at session start",
   "hooks": {
     "SessionStart": [
       {
-        "command": "${CLAUDE_PLUGIN_ROOT}/hooks/check-reminders.sh",
-        "timeout": 5000
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/check-reminders.sh",
+            "timeout": 5000
+          }
+        ]
       }
     ]
   }
